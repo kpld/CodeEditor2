@@ -1,0 +1,10 @@
+# External dependencies (fetched separately, see README)
+/soui4/
+/third_party/
+
+# Build output
+/build/
+/build-*/
+/bin/
+*.user
+.vs/
