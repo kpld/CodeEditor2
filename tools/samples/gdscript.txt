@@ -1,0 +1,5 @@
+# a script
+extends Node
+var name: String = "world"
+func greet(who: String) -> String:/n    return "Hello, " + who + "!"
+func _ready() -> void:/n    print(greet(name))

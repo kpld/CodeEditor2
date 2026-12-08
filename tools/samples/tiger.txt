@@ -1,0 +1,8 @@
+/* a tiger program */
+let
+  var name := "world"
+  function greet(n: string): string =
+    "Hello, " ^ n ^ "!"
+in
+  print(greet(name))
+end

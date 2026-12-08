@@ -1,0 +1,18 @@
+gap> a:=2;
+2
+gap> a:="Hello\nWorld";
+Hello
+World
+gap> Concatenation(a, "Foobar");
+Hello
+World
+Foobar
+gap> # @local x
+gap> x := 42;
+42
+gap> #@if IsBound(x)
+gap> Print("ok\n");
+ok
+gap> #@else
+gap> #@fi
+gap> StopTest();

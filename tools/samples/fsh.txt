@@ -1,0 +1,13 @@
+// sample for fsh
+# sample for fsh
+Profile Alias Extension Invariant Instance ValueSet
+CodeSystem Mapping Logical Resource RuleSet Parent
+Title Description Id Severity InstanceOf Usage
+Source XPath Target contentReference insert and
+or contains named only obeys valueset
+codes from include exclude where system
+exactly Reference Canonical
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

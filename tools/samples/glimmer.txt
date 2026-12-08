@@ -1,0 +1,6 @@
+{{!-- a template --}}
+<div>
+  {{#each this.items as |item|}}
+    <span>{{item.name}}</span>
+  {{/each}}
+</div>

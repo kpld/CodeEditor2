@@ -1,0 +1,6 @@
+;; a function
+(defpackage :hello (:use :cl))
+(in-package :hello)
+(defun greet (name)
+  (format nil "Hello, ~A!" name))
+(format t "~A~%" (greet "world"))

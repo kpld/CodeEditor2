@@ -1,0 +1,5 @@
+// A document
+#set text(size: 11pt)
+= Hello World
+This is *bold* and $x^2 + 1$ math.
+#let greet(name) = [Hello, #name!]

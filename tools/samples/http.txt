@@ -1,0 +1,10 @@
+# a request
+GET https://api.example.com/users?page=1
+Accept: application/json
+Authorization: Bearer token123
+
+###
+POST https://api.example.com/users
+Content-Type: application/json
+
+{"name": "world"}

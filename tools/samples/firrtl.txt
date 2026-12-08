@@ -1,0 +1,7 @@
+; a circuit
+circuit Top :
+  module Top :
+    input clock : Clock
+    input a : UInt<8>
+    output b : UInt<8>
+    b <= add(a, UInt<8>(1))

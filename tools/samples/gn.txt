@@ -1,0 +1,6 @@
+# a build target
+cflags = [ "-O2", "-Wall" ]
+executable("hello") {
+  sources = [ "main.cc" ]
+  cflags = cflags
+}

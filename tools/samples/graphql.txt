@@ -1,0 +1,9 @@
+# A tiny schema
+type User {
+  id: ID!
+  name: String
+  age: Int
+}
+query GetUser($id: ID!) {
+  user(id: $id) { name age }
+}

@@ -1,0 +1,6 @@
+# a class
+class Greeter {
+  fn greet(name: String) -> String {
+    "Hello, ${name}!"
+  }
+}

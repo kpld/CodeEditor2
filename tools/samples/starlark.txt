@@ -1,0 +1,8 @@
+# a build rule
+def greet(name):
+    return "Hello, %s!" % name
+
+def _impl(ctx):
+    print(greet(ctx.attr.name))
+
+my_rule = rule(implementation = _impl)

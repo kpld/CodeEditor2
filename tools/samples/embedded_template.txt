@@ -1,0 +1,6 @@
+<%# a template %>
+<div>
+  <% items.each do |item| %>
+    <span><%= item.name %></span>
+  <% end %>
+</div>

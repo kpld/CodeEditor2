@@ -1,0 +1,4 @@
+project('demo', 'c', version : '1.0')
+# a target
+executable('app', 'main.c',
+  dependencies : [threads])

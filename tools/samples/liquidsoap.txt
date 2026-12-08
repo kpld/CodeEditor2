@@ -1,0 +1,3 @@
+# a stream
+src = single("music.mp3")
+out = output.icecast(%mp3, host="localhost", port=8000, password="hackme", src)

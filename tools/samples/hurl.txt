@@ -1,0 +1,5 @@
+# a request
+GET https://example.org/api/health
+HTTP 200
+[Asserts]
+jsonpath "$.status" == "ok"

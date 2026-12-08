@@ -1,0 +1,6 @@
+// a schema
+#Greeter: {
+    name: string
+    greet: "Hello, \(name)!"
+}
+g: #Greeter & {name: "world"}

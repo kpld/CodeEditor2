@@ -1,0 +1,5 @@
+// a plugin
+public void OnPluginStart() {
+    PrintToServer("Hello, world!");
+}
+int Add(int a, int b) { return a + b; }

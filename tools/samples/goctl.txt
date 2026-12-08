@@ -1,0 +1,7 @@
+// an API
+syntax = "v1"
+type Request { Name string `json:"name"` }
+type Response { Message string `json:"message"` }
+service hello-api {
+    @handler greet post /greet (Request) returns (Response)
+}

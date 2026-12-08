@@ -1,0 +1,6 @@
+// a kernel
+export void add(uniform int n, uniform float a[], uniform float b[], uniform float out[]) {
+    foreach (i = 0 ... n) {
+        out[i] = a[i] + b[i];
+    }
+}

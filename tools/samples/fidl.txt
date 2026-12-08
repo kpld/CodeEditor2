@@ -1,0 +1,8 @@
+// a FIDL library
+library example;
+type Greeter = struct {
+    name string:128;
+};
+protocol Hello {
+    Greet(Greeter) -> (string);
+};

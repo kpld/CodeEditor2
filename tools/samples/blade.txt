@@ -1,0 +1,6 @@
+{{-- a template --}}
+<html>
+@foreach ($items as $item)
+  <li>{{ $item->name }}</li>
+@endforeach
+</html>

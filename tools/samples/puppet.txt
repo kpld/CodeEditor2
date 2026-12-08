@@ -1,0 +1,6 @@
+# a manifest
+class greeter {
+  $name = 'world'
+  notify { "Hello, ${name}!": }
+}
+include greeter

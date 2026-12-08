@@ -1,0 +1,6 @@
+; a ledger
+option "operating_currency" "CNY"
+2026-01-01 open Assets:Cash
+2026-01-02 * "Coffee"
+  Expenses:Food     25.00 CNY
+  Assets:Cash      -25.00 CNY

@@ -1,0 +1,6 @@
+{{/* a template */}}
+<ul>
+{{ range .Items }}
+  <li>{{ .Name }}</li>
+{{ end }}
+</ul>

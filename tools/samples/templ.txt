@@ -1,0 +1,12 @@
+package main
+
+templ greeting(name string) {
+  <div class="hello">
+    <h1>Hello, { name }!</h1>
+    @footer()
+  </div>
+}
+
+templ footer() {
+  <small>Powered by templ</small>
+}

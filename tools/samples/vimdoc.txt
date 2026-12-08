@@ -1,0 +1,5 @@
+*greeter.txt*  A sample help file
+
+GREETER                                        *greeter*
+
+Use |:Greet| to say hello. See |greeter-config|.

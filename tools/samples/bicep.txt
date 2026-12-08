@@ -1,0 +1,8 @@
+// a bicep template
+param location string = 'eastus'
+resource stg 'Microsoft.Storage/storageAccounts@2023-01-01' = {
+  name: 'mystore'
+  location: location
+  sku: { name: 'Standard_LRS' }
+}
+output id string = stg.id

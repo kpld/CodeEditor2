@@ -1,0 +1,5 @@
+(ns example.core)
+;; a line comment
+(defn greet [name]
+  (str "Hello, " name "!"))
+(println (greet "world"))

@@ -1,0 +1,10 @@
+// sample for koto
+# sample for koto
+let and not or return yield
+if then else match switch for
+in loop until while throw try
+catch finally export from import as
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

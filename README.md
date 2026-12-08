@@ -5,6 +5,8 @@ English | [中文](README_CN.md)
 A text / code editor built with [SOUI4](https://github.com/soui4/soui) (a cross-platform C++ DirectUI framework; also mirrored on [Gitee](https://gitee.com/setoutsoft/soui4) for users in China).
 The editing surface is **Scintilla** (hosted in SOUI through its `SScintillaView` control, switched to container mode), but — unlike its sibling project [CodeEditor](https://github.com/kpld/CodeEditor), which uses Scintilla's lexers — **syntax highlighting here is done by [tree-sitter](https://tree-sitter.github.io/tree-sitter/)**: documents are parsed incrementally into a real syntax tree on a background worker thread, and only the visible region is styled. The language table covers **322 languages**, far beyond what lexer-based highlighting ships with.
 
+![CodeEditor2 main window](screenshot.png)
+
 ## 1. Features
 
 | Area | Capabilities |

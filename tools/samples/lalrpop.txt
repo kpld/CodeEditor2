@@ -1,0 +1,7 @@
+// sample for lalrpop
+# sample for lalrpop
+pub grammar match extern type enum
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

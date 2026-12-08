@@ -1,0 +1,5 @@
+# a function
+greet := function(name)
+    return Concatenation("Hello, ", name, "!");
+end;
+Print(greet("world"), "\n");

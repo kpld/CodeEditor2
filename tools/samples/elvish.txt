@@ -1,0 +1,5 @@
+# a function
+fn greet {|name|
+  put "Hello, "$name"!"
+}
+greet world

@@ -1,0 +1,5 @@
+// a pixel shader
+float4 main(float2 uv : TEXCOORD) : SV_Target {
+    float3 color = float3(uv.x, uv.y, 0.5);
+    return float4(color, 1.0);
+}

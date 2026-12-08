@@ -1,0 +1,5 @@
+// a contract
+#[starknet::interface]
+trait IGreeter<TContractState> {
+    fn greet(self: @TContractState, name: felt252) -> felt252;
+}

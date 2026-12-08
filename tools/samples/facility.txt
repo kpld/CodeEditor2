@@ -1,0 +1,9 @@
+// sample for facility
+# sample for facility
+method event service errors data enum
+extern map nullable result required http
+csharp js info obsolete
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

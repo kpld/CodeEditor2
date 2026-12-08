@@ -1,0 +1,2 @@
+github.com/foo/bar v1.2.3 h1:abcdef=
+github.com/foo/bar v1.2.3/go.mod h1:ghijkl=

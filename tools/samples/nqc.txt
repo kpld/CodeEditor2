@@ -1,0 +1,7 @@
+// a program
+task main() {
+    SetSensor(SENSOR_1, SENSOR_TOUCH);
+    OnFwd(OUT_A);
+    Wait(100);
+    Off(OUT_A);
+}

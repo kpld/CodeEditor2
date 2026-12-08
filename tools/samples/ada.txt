@@ -1,0 +1,7 @@
+-- a procedure
+with Ada.Text_IO; use Ada.Text_IO;
+procedure Hello is
+   Name : String := "world";
+begin
+   Put_Line ("Hello, " & Name & "!");
+end Hello;

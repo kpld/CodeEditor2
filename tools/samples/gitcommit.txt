@@ -1,0 +1,5 @@
+feat(editor): add syntax highlighting
+
+# Please enter the commit message for your changes.
+# Lines starting with '#' will be ignored.
+Adds tree-sitter based highlighting.

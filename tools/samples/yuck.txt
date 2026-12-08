@@ -1,0 +1,13 @@
+// sample for yuck
+# sample for yuck
+include defwindow defwidget defvar defpoll deflisten
+geometry children struts for in box
+button calendar centerbox checkbox circular-progress color-button
+color-chooser combo-box-text eventbox expander graph image
+input label literal overlay progress revealer
+scale scroll transform EWW_TEMPS EWW_RAM EWW_DISK
+EWW_BATTERY EWW_CPU
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

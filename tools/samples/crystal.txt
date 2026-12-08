@@ -1,0 +1,7 @@
+# A module
+module Greeter
+  def self.greet(name : String) : String
+    "Hello, #{name}!"
+  end
+end
+puts Greeter.greet("world")

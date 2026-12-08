@@ -1,0 +1,7 @@
+// A simple program
+program Hello;
+var Name: string;
+begin
+  Name := 'world';
+  WriteLn('Hello, ', Name, '!');
+end.

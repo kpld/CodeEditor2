@@ -1,0 +1,5 @@
+// a module
+use fmt;
+export fn main() void = {
+	fmt::printfln("Hello, world!")!;
+};

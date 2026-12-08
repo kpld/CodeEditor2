@@ -1,0 +1,10 @@
+// sample for snl
+# sample for snl
+assign break const continue entry enum
+exit for foreign if monitor option
+program sizeof ss state struct sync
+syncq to typename union when while
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

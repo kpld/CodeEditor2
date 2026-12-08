@@ -1,0 +1,13 @@
+// sample for usd
+# sample for usd
+edit write insert erase minsize resize
+maxsize fill to at append prepend
+pre post loop sloped repeat reset
+oscillate none held linear curve class
+def over asset bool double float
+half int int64 string timecode token
+uchar uint uint64 double2
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

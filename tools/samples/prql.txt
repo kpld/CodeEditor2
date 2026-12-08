@@ -1,0 +1,4 @@
+# a query
+from users
+filter age > 18
+select {name, city = address.city}

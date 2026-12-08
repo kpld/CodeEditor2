@@ -1,0 +1,11 @@
+// sample for sway
+# sample for sway
+for in match if else while
+break continue return contract script predicate
+use mod as pub abi impl
+where trait struct enum storage configurable
+let fn const ref deref move
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

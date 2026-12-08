@@ -1,0 +1,6 @@
+// a module
+module hello;
+import std::io;
+fn String greet(String name) {
+    return io::printf("Hello, %s!", name);
+}

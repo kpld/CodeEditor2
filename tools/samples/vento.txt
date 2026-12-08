@@ -1,0 +1,6 @@
+{{# a template #}}
+<ul>
+{{ for item of items }}
+  <li>{{ item.name }}</li>
+{{ /for }}
+</ul>

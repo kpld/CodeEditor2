@@ -1,0 +1,5 @@
+#lang racket
+;; a function
+(define (greet name)
+  (string-append "Hello, " name "!"))
+(displayln (greet "world"))

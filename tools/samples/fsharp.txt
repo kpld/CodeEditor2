@@ -1,0 +1,8 @@
+// A small module
+module Greeter
+let greet (name: string) : string =
+    sprintf "Hello, %s!" name
+[<EntryPoint>]
+let main args =
+    printfn "%s" (greet "world")
+    0

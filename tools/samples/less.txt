@@ -1,0 +1,10 @@
+@primary: #3b82f6;
+// a mixin
+.rounded(@r: 4px) {
+  border-radius: @r;
+}
+.button {
+  .rounded(8px);
+  color: @primary;
+  &:hover { color: darken(@primary, 10%); }
+}

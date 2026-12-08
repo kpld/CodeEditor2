@@ -1,0 +1,6 @@
+// go.mod
+module example.com/hello
+
+go 1.22
+
+require github.com/foo/bar v1.2.3

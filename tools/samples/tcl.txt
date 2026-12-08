@@ -1,0 +1,5 @@
+# a procedure
+proc greet {name} {
+    return "Hello, $name!"
+}
+puts [greet "world"]

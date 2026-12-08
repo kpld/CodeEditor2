@@ -1,0 +1,4 @@
+// a module
+type greeter = {name: string}
+let greet = (g: greeter) => "Hello, " ++ g.name ++ "!"
+Js.log(greet({name: "world"}))

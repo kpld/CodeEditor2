@@ -1,0 +1,5 @@
+// a schema
+definition user {}
+caveat isMember(org string) { org == "acme" }
+relation viewer: user | group#member
+permission view = viewer + editor

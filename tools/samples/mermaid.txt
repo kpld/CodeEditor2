@@ -1,0 +1,5 @@
+%% a flowchart
+flowchart TD
+  A[Start] --> B{Is it working?}
+  B -->|yes| C[Great]
+  B -->|no| D[Fix it]

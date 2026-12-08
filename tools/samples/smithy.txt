@@ -1,0 +1,7 @@
+// a model
+$version: "2"
+namespace example
+structure Greeter {
+    @required
+    name: String
+}

@@ -1,0 +1,5 @@
+# a config
+schema Greeter:/n    name: str
+    port: int = 8080
+
+g = Greeter {name = "world"}

@@ -1,0 +1,5 @@
+# a function
+function greet -a name
+    echo "Hello, $name!"
+end
+greet world

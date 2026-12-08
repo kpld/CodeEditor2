@@ -1,0 +1,7 @@
+# a recipe
+SUMMARY = "Hello world"
+LICENSE = "MIT"
+SRC_URI = "file://main.c"
+do_compile() {
+    ${CC} ${CFLAGS} -o hello main.c
+}

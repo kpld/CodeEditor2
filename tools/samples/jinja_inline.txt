@@ -1,0 +1,13 @@
+// sample for jinja_inline
+# sample for jinja_inline
+defined recursive block with filter macro
+set trans pluralize autoescape required do
+include import from extends as if
+for in continue break call _
+debug boolean even mapping sequence callable
+integer ne string iterable none test
+divisibleby float le
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

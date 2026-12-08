@@ -1,0 +1,8 @@
+// a config
+name = "demo"
+port = 8080
+enabled = true
+servers {
+  "alpha"
+  "beta"
+}

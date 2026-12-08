@@ -1,0 +1,9 @@
+// a device tree
+/dts-v1/;
+/ {
+  model = "Demo Board";
+  compatible = "vendor,demo";
+  memory@0 {
+    reg = <0x0 0x10000000>;
+  };
+};

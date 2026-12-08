@@ -1,0 +1,7 @@
+// a schema
+namespace java example
+struct User {
+  1: required i32 id,
+  2: optional string name
+}
+service Greeter { string greet(1: string who) }

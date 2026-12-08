@@ -1,0 +1,10 @@
+% compute mean
+function m = mean_of(x)
+    if isempty(x)
+        m = NaN;
+        return;
+    end
+    m = sum(x) / length(x);
+end
+values = [1, 2, 3, 42];
+disp(mean_of(values));

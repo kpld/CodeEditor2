@@ -1,0 +1,13 @@
+// sample for re2c
+# sample for re2c
+re2c local rules flags define cond
+label variable yych state yybm cgoto
+api tags indent yyfill eof sentinel
+condprefix condenumprefix labelprefix startlabel posix-captures max
+maxnmatch mtags stags header getstate ignore
+substitute fail default custom match-empty match-none
+error functions free-form
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

@@ -1,0 +1,7 @@
+{
+  // a comment
+  name: 'hello',
+  version: 1.0,
+  tags: ['a', 'b'],
+  trailing: true,
+}

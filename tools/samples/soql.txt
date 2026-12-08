@@ -1,0 +1,13 @@
+// sample for soql
+# sample for soql
+AND OR NOT LIKE NOT_IN INCLUDES
+EXCLUDES IN TRUE FALSE ABOVE ABOVE_OR_BELOW
+ALL AS ASC AT BELOW CUSTOM
+DATA_CATEGORY DESC ELSE END FIELDS FOR
+FROM GROUP_BY HAVING LIMIT NULLS_FIRST NULLS_LAST
+OFFSET ORDER_BY REFERENCE SELECT STANDARD THEN
+TRACKING TYPEOF UPDATE USING
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

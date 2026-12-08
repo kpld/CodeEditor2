@@ -1,0 +1,3 @@
+"$# ${name} $1 $2"
+fmt"{x:>10} {y:.3f} {z}"
+"$name is $age years old"

@@ -1,0 +1,6 @@
+# a Kconfig
+config GREETER
+    tristate "Greeter support"
+    default y
+    help
+      Say hello to the world.

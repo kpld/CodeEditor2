@@ -1,0 +1,13 @@
+// sample for wit
+# sample for wit
+since unstable deprecated constructor use func
+external-id type interface world package resource
+record enum flags variant static async
+include import export as with u8
+u16 u32 u64 s8 s16 s32
+s64 f32 f64 char bool string
+tuple list option
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

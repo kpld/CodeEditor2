@@ -1,0 +1,9 @@
+// sample for kitty
+# sample for kitty
+steps cubic-bezier pt px ratio ignore-shell
+c all map mouse_map set_colors grabbed
+ungrabbed
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

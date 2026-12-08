@@ -1,0 +1,9 @@
+// sample for angular
+# sample for angular
+for empty if else switch case
+default defer placeholder loading error true
+false this null
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

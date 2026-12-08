@@ -1,0 +1,6 @@
+# a recipe
+build:
+    cargo build --release
+
+test target="all":
+    cargo test {{target}}

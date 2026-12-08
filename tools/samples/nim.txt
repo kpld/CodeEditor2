@@ -1,0 +1,6 @@
+# a comment
+type Greeter = object
+  name: string
+proc greet(g: Greeter): string =
+  "Hello, " & g.name & "!"
+echo greet(Greeter(name: "world"))

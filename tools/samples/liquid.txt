@@ -1,0 +1,4 @@
+{% comment %} a template {% endcomment %}
+{% for item in items %}
+  {{ item.name }}
+{% endfor %}

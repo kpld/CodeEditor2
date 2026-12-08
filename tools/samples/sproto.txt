@@ -1,0 +1,8 @@
+# a schema
+.Person {
+    name 0 : string
+    age  1 : integer
+}
+Greeter 1 {
+    request 0 : Person
+}

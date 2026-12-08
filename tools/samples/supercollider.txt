@@ -1,0 +1,9 @@
+// sample for supercollider
+# sample for supercollider
+if while case switch try protect
+for forBy arg classvar const var
+this super
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

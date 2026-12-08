@@ -1,0 +1,10 @@
+// sample for ralph
+# sample for ralph
+fn Contract TxScript Interface AssetScript struct
+enum event mapping pub Abstract while
+for return if else const let
+emit extends embeds implements
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

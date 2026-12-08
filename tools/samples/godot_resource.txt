@@ -1,0 +1,5 @@
+; a resource
+[gd_resource type="Texture2D" load_steps=2 format=3]
+[resource]
+image = Texture2D.new()
+flags = 7

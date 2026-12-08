@@ -1,0 +1,7 @@
+// A package
+package hello
+import "core:fmt"
+greet :: proc(name: string) -> string {
+    return fmt.aprintf("Hello, %s!", name)
+}
+main :: proc() { fmt.println(greet("world")) }

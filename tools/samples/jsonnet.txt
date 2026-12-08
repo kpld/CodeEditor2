@@ -1,0 +1,7 @@
+// a config
+local greet(name) = 'Hello, ' + name + '!';
+{
+  name: 'world',
+  message: greet('world'),
+  tags: ['a', 'b'],
+}

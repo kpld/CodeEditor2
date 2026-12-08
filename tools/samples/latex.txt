@@ -1,0 +1,6 @@
+\documentclass{article}
+% a comment
+\begin{document}
+\section{Hello}
+This is \textbf{bold} and $x^2 + 1$ math.
+\end{document}

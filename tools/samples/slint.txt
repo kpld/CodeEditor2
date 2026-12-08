@@ -1,0 +1,6 @@
+// a component
+export component App inherits Window {
+    width: 300px;
+    height: 120px;
+    Text { text: "Hello, world!"; }
+}

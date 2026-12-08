@@ -1,0 +1,3 @@
+# a config
+let Greeter = { name | Str, greet | Str } in
+{ name = "world", greet = "Hello!" } | Greeter

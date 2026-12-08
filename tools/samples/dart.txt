@@ -1,0 +1,10 @@
+// A simple class
+class Greeter {
+  final String name;
+  Greeter(this.name);
+  String greet() => 'Hello, $name!';
+}
+void main() {
+  var g = Greeter('World');
+  print(g.greet());
+}

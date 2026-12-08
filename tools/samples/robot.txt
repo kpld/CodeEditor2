@@ -1,0 +1,7 @@
+*** Settings ***
+Library    Collections
+
+*** Test Cases ***
+Greet World
+    ${msg}=    Set Variable    Hello, world!
+    Should Contain    ${msg}    Hello

@@ -1,0 +1,11 @@
+// sample for agda
+# sample for agda
+import where data rewrite postulate public
+private tactic Prop quote renaming open
+in hiding constructor abstract let field
+mutual module infix infixl infixr record
+forall
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

@@ -1,0 +1,5 @@
+# a tape
+Output demo.gif
+Set FontSize 16
+Type "echo Hello, world!" Enter
+Sleep 1s

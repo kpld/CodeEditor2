@@ -1,0 +1,11 @@
+// sample for leo
+# sample for leo
+assert assert_eq assert_neq block console const
+let mapping program self then record
+struct in constant private public network
+async finalize function inline transition import
+return for else if
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

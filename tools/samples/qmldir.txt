@@ -1,0 +1,4 @@
+# a QML module
+module Example.Greeter
+Greeter 1.0 Greeter.qml
+singleton Theme 1.0 Theme.qml

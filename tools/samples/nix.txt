@@ -1,0 +1,7 @@
+{ pkgs ? import <nixpkgs> {} }:
+# a derivation
+pkgs.stdenv.mkDerivation {
+  name = "hello-1.0";
+  src = ./.;
+  buildInputs = [ pkgs.gcc ];
+}

@@ -1,0 +1,7 @@
+// a QML component
+import QtQuick 2.15
+Rectangle {
+    width: 200; height: 100
+    color: "#3b82f6"
+    Text { text: "Hello, world!"; anchors.centerIn: parent }
+}

@@ -1,0 +1,7 @@
+# desktop entry
+[Desktop Entry]
+Type=Application
+Name=Hello
+Exec=hello %U
+Icon=hello
+Categories=Utility;

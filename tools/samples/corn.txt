@@ -1,0 +1,7 @@
+{
+  // a config
+  name = "demo"
+  port = 8080
+  tags = ["a", "b"]
+  nested = { key = $name }
+}

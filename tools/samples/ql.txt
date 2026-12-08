@@ -1,0 +1,5 @@
+// a query
+import cpp
+from Function f
+where f.getName() = "main"
+select f, "entry point"

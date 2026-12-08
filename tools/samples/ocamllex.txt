@@ -1,0 +1,10 @@
+{
+open Parser
+let digit = ['0'-'9']
+}
+rule token = parse
+  | digit+ as n { INT (int_of_string n) }
+  | "let"       { LET }
+  | "if"        { IF }
+  | [' ' '\t'] { token lexbuf }
+  | eof         { EOF }

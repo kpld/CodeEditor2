@@ -1,0 +1,5 @@
+/**
+ * Greets a person.
+ * @param {string} name - the name
+ * @returns {string} greeting
+ */

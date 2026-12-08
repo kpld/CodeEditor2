@@ -1,0 +1,6 @@
+{# a template #}
+<html>
+{% for item in items %}
+  <li>{{ item.name }}</li>
+{% endfor %}
+</html>

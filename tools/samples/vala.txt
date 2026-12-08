@@ -1,0 +1,7 @@
+// a class
+public class Greeter : Object {
+    public string greet (string name) {
+        return "Hello, %s!".printf (name);
+    }
+}
+void main () { stdout.printf ("%s\n", new Greeter ().greet ("world")); }

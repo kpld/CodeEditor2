@@ -1,0 +1,5 @@
+ ' a component
+sub Main()
+    name = "world"
+    print "Hello, " + name + "!"
+end sub

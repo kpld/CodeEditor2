@@ -1,0 +1,9 @@
+# a policy
+package hello
+
+default allow = false
+
+allow {
+    input.user == "admin"
+    input.count > 0
+}

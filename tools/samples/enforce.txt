@@ -1,0 +1,10 @@
+// sample for enforce
+# sample for enforce
+const default extends new delete return
+if else switch case while for
+foreach continue break enum class typedef
+ref auto
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

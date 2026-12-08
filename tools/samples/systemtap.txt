@@ -1,0 +1,7 @@
+// a probe
+probe begin {
+    printf("Hello, world!\n")
+}
+probe syscall.open {
+    printf("open: %s\n", filename)
+}

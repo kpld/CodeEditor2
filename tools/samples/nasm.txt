@@ -1,0 +1,6 @@
+; a routine
+section .text
+global _start
+_start:/n    mov eax, 1
+    mov ebx, 42
+    int 0x80

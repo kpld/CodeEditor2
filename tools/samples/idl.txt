@@ -1,0 +1,6 @@
+// an interface
+module Demo {
+  interface Greeter {
+    string greet(in string name);
+  };
+};

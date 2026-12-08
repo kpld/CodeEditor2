@@ -1,0 +1,7 @@
+// a class
+class Greeter {
+    String name
+    String greet() { "Hello, ${name}!" }
+}
+def g = new Greeter(name: 'world')
+println g.greet()

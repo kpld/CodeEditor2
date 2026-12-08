@@ -1,0 +1,6 @@
+# build output
+build/
+*.o
+*.dll
+!vendor/*.dll
+node_modules/

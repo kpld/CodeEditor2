@@ -1,0 +1,7 @@
+// sample for t32
+# sample for t32
+enum struct union sizeof const volatile
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

@@ -1,0 +1,7 @@
+# ssh config
+Host example
+    HostName example.com
+    User admin
+    Port 2222
+Host *
+    ServerAliveInterval 60

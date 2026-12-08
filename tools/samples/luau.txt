@@ -1,0 +1,10 @@
+// sample for luau
+# sample for luau
+return local type export do end
+while repeat until if elseif else
+then for function and not or
+in typeof _VERSION
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

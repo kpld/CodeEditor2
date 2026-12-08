@@ -1,0 +1,5 @@
+# a transform
+.foo = upcase!(.name)
+if .status == 200 {
+  .ok = true
+}

@@ -1,0 +1,6 @@
+! a program
+program hello
+  implicit none
+  character(len=20) :: name = 'world'
+  print *, 'Hello, ', trim(name), '!'
+end program hello

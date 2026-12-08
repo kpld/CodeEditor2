@@ -1,0 +1,4 @@
+# a plot
+set title "Hello"
+set xlabel "x"
+plot sin(x) with lines lw 2 title "sine"

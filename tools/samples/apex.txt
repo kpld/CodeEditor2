@@ -1,0 +1,11 @@
+// sample for apex
+# sample for apex
+break catch class continue do else
+enum extends finally for get if
+implements instanceof interface new on return
+set switch throw try trigger when
+while System.runAs
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

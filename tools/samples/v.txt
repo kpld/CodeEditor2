@@ -1,0 +1,8 @@
+// A module
+module greeter
+pub fn greet(name string) string {
+    return 'Hello, ${name}!'
+}
+fn main() {
+    println(greeter.greet('world'))
+}

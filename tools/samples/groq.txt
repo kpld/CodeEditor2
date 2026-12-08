@@ -1,0 +1,5 @@
+// a query
+*[_type == "post" && published == true] {
+  title,
+  "author": author->name
+}

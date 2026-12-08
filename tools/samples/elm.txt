@@ -1,0 +1,5 @@
+-- a module
+module Hello exposing (main)
+greet : String -> String
+greet name = "Hello, " ++ name ++ "!"
+main = text (greet "world")

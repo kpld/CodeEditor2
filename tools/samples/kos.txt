@@ -1,0 +1,6 @@
+// a module
+import base
+fun greet(name) {
+    return "Hello, " + name + "!";
+}
+print(greet("world"))

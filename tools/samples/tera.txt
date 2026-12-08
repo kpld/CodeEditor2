@@ -1,0 +1,9 @@
+{# a template #}
+<html>
+{% for item in items %}
+  <li>{{ item.name | upper }}</li>
+{% endfor %}
+{% if user.is_admin %}
+  <p>Welcome, {{ user.name }}</p>
+{% endif %}
+</html>

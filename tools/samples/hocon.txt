@@ -1,0 +1,7 @@
+# a config
+app {
+  name = demo
+  port = 8080
+  enabled = true
+  tags = [a, b]
+}

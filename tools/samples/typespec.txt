@@ -1,0 +1,7 @@
+// a model
+@service({ title: "Greeter" })
+namespace Demo;
+model User {
+  id: int32;
+  name: string;
+}

@@ -1,0 +1,10 @@
+// sample for func
+# sample for func
+version not-version test-version-set asm impure inline
+inline_ref method_id type return if ifnot
+else elseif elseifnot until try catch
+do forall repeat while const global
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

@@ -1,0 +1,13 @@
+// sample for tlaplus
+# sample for tlaplus
+ACTION ASSUME ASSUMPTION AXIOM BY CASE
+CHOOSE CONSTANT CONSTANTS COROLLARY DEF DEFINE
+DEFS ELSE EXCEPT EXTENDS HAVE HIDE
+IF IN INSTANCE LAMBDA LEMMA LET
+LOCAL MODULE NEW OBVIOUS OMITTED ONLY
+OTHER PICK PROOF PROPOSITION PROVE QED
+RECURSIVE SF_ STATE SUFFICES
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

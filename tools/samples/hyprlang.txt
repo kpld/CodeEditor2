@@ -1,0 +1,7 @@
+# hyprland config
+$mod = SUPER
+bind = $mod, Q, exec, kitty
+general {
+    gaps_in = 5
+    border_size = 2
+}

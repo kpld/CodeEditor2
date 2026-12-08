@@ -1,0 +1,7 @@
+// a module
+import std.stdio;
+class Greeter {
+    string name;
+    string greet() { return "Hello, " ~ name; }
+}
+void main() { writeln(new Greeter().greet()); }

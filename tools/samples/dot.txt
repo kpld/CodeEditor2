@@ -1,0 +1,6 @@
+// a graph
+digraph G {
+  A [label="Start"];
+  B [label="End"];
+  A -> B [label="go"];
+}

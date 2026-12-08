@@ -1,0 +1,6 @@
+@* a template *@
+<div>
+@foreach (var item in items) {
+  <span>@item.Name</span>
+}
+</div>

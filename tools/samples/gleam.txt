@@ -1,0 +1,6 @@
+// a module
+pub type Greeter { Greeter(name: String) }
+pub fn greet(g: Greeter) -> String {
+  "Hello, " <> g.name <> "!"
+}
+pub fn main() { io.println(greet(Greeter("world"))) }

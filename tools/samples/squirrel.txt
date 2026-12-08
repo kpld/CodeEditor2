@@ -1,0 +1,5 @@
+// a class
+class Greeter {
+  constructor(name) { this.name = name; }
+  function greet() { return "Hello, " + this.name + "!"; }
+}

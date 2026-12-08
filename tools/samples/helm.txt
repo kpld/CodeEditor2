@@ -1,0 +1,10 @@
+# Helm template
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}-app
+spec:
+  replicas: {{ .Values.replicaCount | default 1 }}
+  {{- if .Values.enabled }}
+  image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+  {{- end }}

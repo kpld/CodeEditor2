@@ -1,0 +1,13 @@
+// sample for ocaml_interface
+# sample for ocaml_interface
+and as assert begin borrow_ class
+constraint do done downto effect else
+end exception external for fun function
+functor if in include inherit initializer
+kind_ lazy let local_ match method
+mod module mutable new nonrec object
+of open private rec
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

@@ -1,0 +1,5 @@
+# Ruby signature
+class Greeter
+  attr_reader name: String
+  def greet: (String name) -> String
+end

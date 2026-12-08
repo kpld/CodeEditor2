@@ -1,0 +1,8 @@
+// sample for runescript
+# sample for runescript
+true false null return while default
+if else case calc
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

@@ -1,0 +1,4 @@
+; a function
+(fn greet [name]
+  (.. "Hello, " name "!"))
+(print (greet "world"))

@@ -1,0 +1,10 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+# greet someone
+my $name = "world";
+sub hello {
+    my ($n) = @_;
+    return "Hello, $n!\n";
+}
+print hello($name);

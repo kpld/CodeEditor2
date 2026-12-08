@@ -1,0 +1,2 @@
+# a filter
+.users[] | select(.age > 18) | {name, city: .address.city}

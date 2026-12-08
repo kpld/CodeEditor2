@@ -1,0 +1,3 @@
+-- a recipe
+Add @flour{200%g} and @water{150%ml} to a ~{5%minutes} bowl.
+>> source: https://example.com

@@ -1,0 +1,12 @@
+// sample for earthfile
+# sample for earthfile
+ARG BUILD CACHE CMD COPY DO
+ENTRYPOINT ENV EXPOSE FROM FUNCTION HOST
+IMPORT LABEL LET PROJECT RUN SET
+USER VERSION VOLUME WORKDIR FOR IN
+END IF ELSE AS TRY FINALLY
+WAIT
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

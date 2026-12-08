@@ -1,0 +1,8 @@
+# a class
+.class public Lcom/example/Greeter;
+.super Ljava/lang/Object;
+.method public greet(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+    const-string v0, "Hello"
+    return-object v0
+.end method

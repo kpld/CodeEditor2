@@ -1,0 +1,6 @@
+defmodule Greeter do
+  # a comment
+  @moduledoc "Example module"
+  def greet(name), do: "Hello #{name}!"
+end
+IO.puts(Greeter.greet("world"))

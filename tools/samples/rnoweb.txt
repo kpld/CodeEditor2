@@ -1,0 +1,7 @@
+\documentclass{article}
+\begin{document}
+<<chunk1>>=
+x <- 1:10
+mean(x)
+@
+\end{document}

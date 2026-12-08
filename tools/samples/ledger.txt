@@ -1,0 +1,8 @@
+; a ledger
+2026-01-01 Opening balance
+    Assets:Cash        1000.00
+    Equity:Opening
+
+2026-01-02 Coffee
+    Expenses:Food       25.00
+    Assets:Cash

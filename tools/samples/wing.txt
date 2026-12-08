@@ -1,0 +1,4 @@
+// a resource
+bring cloud;
+let bucket = new cloud.Bucket();
+new cloud.Function(inflight () => { log("Hello"); });

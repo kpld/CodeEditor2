@@ -1,0 +1,7 @@
+// sample for po
+# sample for po
+msgctxt msgid msgid_plural msgstr msgstr_plural
+"Hello, world!" 42 3.14 true
+name = value; function greet(name) { return name; }
+<tag attribute="value">content</tag>
+@decorator (identifier) [list] {block}

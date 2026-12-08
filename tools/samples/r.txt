@@ -1,0 +1,7 @@
+# Compute the mean
+mean_of <- function(x) {
+  if (length(x) == 0) return(NA)
+  sum(x) / length(x)
+}
+values <- c(1, 2, 3, 42)
+print(mean_of(values))

@@ -1,0 +1,5 @@
+# a build file
+cflags = -O2 -Wall
+rule cc
+  command = gcc $cflags -c $in -o $out
+build main.o: cc main.c
